@@ -1,6 +1,6 @@
 # 🧮 Datatypes-Complex Number Creation in Python
 ## NAME: PRIYANKA S
-## REGISTER NO: 212225050029
+## REGISTER NO: 212225050040
 ## 🎯 Aim
 To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
 
